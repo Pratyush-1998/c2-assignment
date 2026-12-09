@@ -1,0 +1,110 @@
+[
+  {
+    "file": "sample_docs/employee_handbook.md",
+    "documentId": "all-employee-handbook",
+    "documentName": "Employee Handbook 2026",
+    "team": "public",
+    "visibility": "public",
+    "version": "4.0",
+    "lastUpdated": "2026-01-10"
+  },
+  {
+    "file": "sample_docs/all_office_holiday_list.md",
+    "documentId": "all-office-holiday-list",
+    "documentName": "Office Hours and Holiday List 2026",
+    "team": "public",
+    "visibility": "public",
+    "version": "1.0",
+    "lastUpdated": "2026-01-02"
+  },
+  {
+    "file": "sample_docs/all_code_of_conduct.md",
+    "documentId": "all-code-of-conduct",
+    "documentName": "Code of Conduct",
+    "team": "public",
+    "visibility": "public",
+    "version": "3.0",
+    "lastUpdated": "2026-01-05"
+  },
+  {
+    "file": "sample_docs/all_it_security_handbook.md",
+    "documentId": "all-it-security-handbook",
+    "documentName": "IT Security Handbook",
+    "team": "public",
+    "visibility": "public",
+    "version": "2.2",
+    "lastUpdated": "2026-05-12"
+  },
+  {
+    "file": "sample_docs/all_incident_runbook.md",
+    "documentId": "all-incident-runbook",
+    "documentName": "Incident Response Runbook",
+    "team": "public",
+    "visibility": "public",
+    "version": "2.0",
+    "lastUpdated": "2026-03-20"
+  },
+  {
+    "file": "sample_docs/hr_leave_policy_v1.md",
+    "documentId": "hr-leave-policy",
+    "documentName": "Leave Policy (version 1.0)",
+    "team": "hr",
+    "visibility": "team",
+    "version": "1.0",
+    "lastUpdated": "2024-02-01"
+  },
+  {
+    "file": "sample_docs/hr_leave_policy_v2.md",
+    "documentId": "hr-leave-policy",
+    "documentName": "Leave Policy",
+    "team": "hr",
+    "visibility": "team",
+    "version": "2.0",
+    "lastUpdated": "2026-01-15"
+  },
+  {
+    "file": "sample_docs/hr_salary_bands.md",
+    "documentId": "hr-salary-bands",
+    "documentName": "Salary Bands and Compensation",
+    "team": "hr",
+    "visibility": "team",
+    "version": "3.1",
+    "lastUpdated": "2026-03-01"
+  },
+  {
+    "file": "sample_docs/hr_disciplinary_process.md",
+    "documentId": "hr-disciplinary-process",
+    "documentName": "Disciplinary Process",
+    "team": "hr",
+    "visibility": "team",
+    "version": "1.2",
+    "lastUpdated": "2025-06-10"
+  },
+  {
+    "file": "sample_docs/finance_expense_policy.md",
+    "documentId": "finance-expense-policy",
+    "documentName": "Travel and Expense Policy",
+    "team": "finance",
+    "visibility": "team",
+    "version": "2.0",
+    "lastUpdated": "2026-02-01"
+  },
+  {
+    "file": "sample_docs/finance_budget_approval.md",
+    "documentId": "finance-budget-approval",
+    "documentName": "Budget and Purchase Approval Guideline",
+    "team": "finance",
+    "visibility": "team",
+    "version": "1.4",
+    "lastUpdated": "2025-11-20"
+  },
+  {
+    "file": "sample_docs/finance_audit_checklist.md",
+    "documentId": "finance-audit-checklist",
+    "documentName": "Internal Audit Checklist",
+    "team": "finance",
+    "visibility": "team",
+    "version": "1.0",
+    "lastUpdated": "2026-04-05"
+  }
+]

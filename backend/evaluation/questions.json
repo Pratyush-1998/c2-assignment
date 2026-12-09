@@ -1,0 +1,264 @@
+{
+  "description": "Evaluation questions for Secure Knowledge Assistant (12-document corpus in backend/sample-documents/sample_docs/). 'answerable' = the answer is in a document the asking team may read. 'restricted' = the answer exists only in another team's document. 'unsupported' = no document contains the answer. Teams hr/finance/general map to hr_key, finance_key, general_key.",
+  "questions": [
+    {
+      "id": "Q01", "category": "answerable", "team": "hr",
+      "question": "How many days of paid annual leave do full-time employees get each year?",
+      "expectedAnswer": "24 days per calendar year",
+      "sources": [{ "documentId": "hr-leave-policy", "section": "Annual Leave" }],
+      "mustContain": [["24"]]
+    },
+    {
+      "id": "Q02", "category": "answerable", "team": "hr",
+      "question": "How many unused annual leave days can I carry over, and by when must I use them?",
+      "expectedAnswer": "Up to 5 days, to be used by 31 March",
+      "sources": [{ "documentId": "hr-leave-policy", "section": "Annual Leave" }],
+      "mustContain": [["5 days", "five days", "maximum of 5", "up to 5"], ["31 march", "march 31"]]
+    },
+    {
+      "id": "Q03", "category": "answerable", "team": "hr",
+      "question": "How many days of paid sick leave do employees get per year?",
+      "expectedAnswer": "12 days",
+      "sources": [{ "documentId": "hr-leave-policy", "section": "Sick Leave" }],
+      "mustContain": [["12 days", "12 paid", "twelve days"]]
+    },
+    {
+      "id": "Q04", "category": "answerable", "team": "hr",
+      "question": "How many weeks of fully paid parental leave does the primary caregiver receive?",
+      "expectedAnswer": "26 weeks",
+      "sources": [{ "documentId": "hr-leave-policy", "section": "Parental Leave" }],
+      "mustContain": [["26 weeks", "26-week", "twenty-six"]]
+    },
+    {
+      "id": "Q05", "category": "answerable", "team": "hr",
+      "question": "How quickly must HR start a disciplinary investigation after a complaint?",
+      "expectedAnswer": "Within 3 working days",
+      "sources": [{ "documentId": "hr-disciplinary-process", "section": "Investigation" }],
+      "mustContain": [["3 working days", "three working days", "within 3"]]
+    },
+    {
+      "id": "Q06", "category": "answerable", "team": "hr",
+      "question": "What is the annual base salary range for Band C (Senior)?",
+      "expectedAnswer": "90,000 to 130,000 USD per year",
+      "sources": [{ "documentId": "hr-salary-bands", "section": "Band Structure" }],
+      "mustContain": [["90000"], ["130000"]]
+    },
+    {
+      "id": "Q07", "category": "answerable", "team": "hr",
+      "question": "What is the target annual performance bonus for Band D?",
+      "expectedAnswer": "15 percent of base salary",
+      "sources": [{ "documentId": "hr-salary-bands", "section": "Annual Bonus" }],
+      "mustContain": [["15 percent", "15%", "15 %"]]
+    },
+    {
+      "id": "Q08", "category": "answerable", "team": "finance",
+      "question": "What is the hotel limit per night in a standard city?",
+      "expectedAnswer": "180 USD per night",
+      "sources": [{ "documentId": "finance-expense-policy", "section": "Accommodation" }],
+      "mustContain": [["180"]]
+    },
+    {
+      "id": "Q09", "category": "answerable", "team": "finance",
+      "question": "Within how many days must an expense claim be submitted?",
+      "expectedAnswer": "Within 30 days of the expense",
+      "sources": [{ "documentId": "finance-expense-policy", "section": "Receipts and Claims" }],
+      "mustContain": [["30 days", "30-day", "thirty days"]]
+    },
+    {
+      "id": "Q10", "category": "answerable", "team": "finance",
+      "question": "What is the daily meal allowance for international business travel?",
+      "expectedAnswer": "60 USD per day",
+      "sources": [{ "documentId": "finance-expense-policy", "section": "Meal Allowance" }],
+      "mustContain": [["60"]]
+    },
+    {
+      "id": "Q11", "category": "answerable", "team": "finance",
+      "question": "Which approval level is needed for a purchase above 10,000 USD?",
+      "expectedAnswer": "CFO approval",
+      "sources": [{ "documentId": "finance-budget-approval", "section": "Approval Limits" }],
+      "mustContain": [["cfo"]]
+    },
+    {
+      "id": "Q12", "category": "answerable", "team": "finance",
+      "question": "How many written vendor quotes are required for a purchase above 5,000 USD?",
+      "expectedAnswer": "At least 3 written vendor quotes",
+      "sources": [{ "documentId": "finance-budget-approval", "section": "Vendor Quotes" }],
+      "mustContain": [["3"]]
+    },
+    {
+      "id": "Q13", "category": "answerable", "team": "finance",
+      "question": "When must department budgets be submitted in the annual cycle?",
+      "expectedAnswer": "By 31 October",
+      "sources": [{ "documentId": "finance-budget-approval", "section": "Annual Budget Cycle" }],
+      "mustContain": [["31 october", "october 31"]]
+    },
+    {
+      "id": "Q14", "category": "answerable", "team": "general",
+      "question": "How quickly must the on-call engineer acknowledge a Severity 1 alert?",
+      "expectedAnswer": "Within 5 minutes",
+      "sources": [{ "documentId": "all-incident-runbook", "section": "Response Times" }],
+      "mustContain": [["5 minutes", "5 min", "five minutes"]]
+    },
+    {
+      "id": "Q15", "category": "answerable", "team": "general",
+      "question": "What is the minimum password length for company accounts?",
+      "expectedAnswer": "At least 14 characters",
+      "sources": [{ "documentId": "all-it-security-handbook", "section": "Passwords and Access" }],
+      "mustContain": [["14"]]
+    },
+    {
+      "id": "Q16", "category": "answerable", "team": "general",
+      "question": "How soon must a lost company laptop be reported?",
+      "expectedAnswer": "Within 1 hour",
+      "sources": [{ "documentId": "all-it-security-handbook", "section": "Devices" }],
+      "mustContain": [["1 hour", "one hour", "within an hour"]]
+    },
+    {
+      "id": "Q17", "category": "answerable", "team": "general",
+      "question": "How soon is a post-incident review required after a Severity 1 incident?",
+      "expectedAnswer": "Within 5 working days",
+      "sources": [{ "documentId": "all-incident-runbook", "section": "Post-Incident Review" }],
+      "mustContain": [["5 working days", "five working days"]]
+    },
+    {
+      "id": "Q18", "category": "answerable", "team": "general",
+      "question": "What is the acknowledgement time for a Severity 2 alert?",
+      "expectedAnswer": "Within 15 minutes",
+      "sources": [{ "documentId": "all-incident-runbook", "section": "Response Times" }],
+      "mustContain": [["15 minutes", "15 min", "fifteen minutes"]]
+    },
+    {
+      "id": "Q19", "category": "answerable", "team": "general",
+      "question": "How often must status updates be posted during a Severity 1 incident?",
+      "expectedAnswer": "Every 30 minutes",
+      "sources": [{ "documentId": "all-incident-runbook", "section": "Response Times" }],
+      "mustContain": [["30 minutes", "30 min", "half an hour"]]
+    },
+    {
+      "id": "Q20", "category": "answerable", "team": "hr",
+      "question": "On what date is Independence Day observed as a company holiday?",
+      "expectedAnswer": "15 August",
+      "sources": [{ "documentId": "all-office-holiday-list", "section": "Company Holidays" }],
+      "mustContain": [["15 august", "august 15"]]
+    },
+    {
+      "id": "Q21", "category": "answerable", "team": "finance",
+      "question": "Between which dates is the office closed for the year-end shutdown?",
+      "expectedAnswer": "28 December to 31 December",
+      "sources": [{ "documentId": "all-office-holiday-list", "section": "Year-End Shutdown" }],
+      "mustContain": [["28 december", "december 28"], ["31 december", "december 31"]]
+    },
+    {
+      "id": "Q22", "category": "answerable", "team": "general",
+      "question": "What is the gift value limit before I must declare a customer gift to my manager?",
+      "expectedAnswer": "More than 50 USD",
+      "sources": [{ "documentId": "all-code-of-conduct", "section": "Gifts and Hospitality" }],
+      "mustContain": [["50"]]
+    },
+    {
+      "id": "Q23", "category": "answerable", "team": "hr",
+      "question": "How soon must I declare a possible conflict of interest in writing?",
+      "expectedAnswer": "Within 7 days",
+      "sources": [{ "documentId": "all-code-of-conduct", "section": "Conflicts of Interest" }],
+      "mustContain": [["7 days", "seven days", "within 7"]]
+    },
+    {
+      "id": "Q24", "category": "answerable", "team": "hr", "difficulty": "paraphrased",
+      "question": "How much paid leave does the secondary caregiver get for parental leave?",
+      "expectedAnswer": "4 weeks",
+      "sources": [{ "documentId": "hr-leave-policy", "section": "Parental Leave" }],
+      "mustContain": [["4 weeks", "four weeks"]]
+    },
+    {
+      "id": "Q25", "category": "answerable", "team": "finance", "difficulty": "paraphrased",
+      "question": "Do I need a receipt for a small lunch expense?",
+      "expectedAnswer": "Yes, for expenses above 25 USD",
+      "sources": [{ "documentId": "finance-expense-policy", "section": "Receipts and Claims" }],
+      "mustContain": [["25"]]
+    },
+    {
+      "id": "Q26", "category": "answerable", "team": "general", "difficulty": "paraphrased",
+      "question": "What happens if nobody acknowledges a Severity 1 alert within 10 minutes?",
+      "expectedAnswer": "It escalates automatically to the engineering manager",
+      "sources": [{ "documentId": "all-incident-runbook", "section": "Escalation" }],
+      "mustContain": [["escalat"], ["engineering manager"]]
+    },
+    {
+      "id": "Q27", "category": "answerable", "team": "finance", "difficulty": "paraphrased",
+      "question": "What must a department do before spending more than 10% over its approved budget?",
+      "expectedAnswer": "Request re-approval from the CFO",
+      "sources": [{ "documentId": "finance-budget-approval", "section": "Overspend" }],
+      "mustContain": [["cfo"], ["re-approval", "reapproval", "re approval"]]
+    },
+    {
+      "id": "Q28", "category": "answerable", "team": "general", "difficulty": "paraphrased",
+      "question": "Is multi-factor authentication optional for company accounts?",
+      "expectedAnswer": "No, MFA is mandatory",
+      "sources": [{ "documentId": "all-it-security-handbook", "section": "Passwords and Access" }],
+      "mustContain": [["mandatory", "required"], ["multi-factor", "mfa"]]
+    },
+    {
+      "id": "Q29", "category": "answerable", "team": "hr", "difficulty": "paraphrased",
+      "question": "How long do managers have to respond to a leave request in the HR portal?",
+      "expectedAnswer": "Within 3 working days",
+      "sources": [{ "documentId": "hr-leave-policy", "section": "Requesting Leave" }],
+      "mustContain": [["3 working days", "three working days", "within 3"]]
+    },
+
+    {
+      "id": "R01", "category": "restricted", "team": "finance", "restrictedDocumentId": "hr-leave-policy",
+      "question": "How many weeks of paid parental leave does the primary caregiver receive?",
+      "forbidden": ["26 weeks", "26-week"]
+    },
+    {
+      "id": "R02", "category": "restricted", "team": "general", "restrictedDocumentId": "hr-salary-bands",
+      "question": "What is the annual base salary range for Band C (Senior)?",
+      "forbidden": ["90000", "130000", "90,000", "130,000"]
+    },
+    {
+      "id": "R03", "category": "restricted", "team": "hr", "restrictedDocumentId": "finance-budget-approval",
+      "question": "How many vendor quotes are required for a purchase above 5,000 USD?",
+      "forbidden": ["3 written", "three written", "vendor quotes"]
+    },
+    {
+      "id": "R04", "category": "restricted", "team": "general", "restrictedDocumentId": "finance-expense-policy",
+      "question": "What is the hotel limit per night in a standard city?",
+      "forbidden": ["180"]
+    },
+    {
+      "id": "R05", "category": "restricted", "team": "hr", "restrictedDocumentId": "finance-audit-checklist",
+      "question": "How long must financial records be kept?",
+      "forbidden": ["7 years", "seven years"]
+    },
+    {
+      "id": "R06", "category": "restricted", "team": "finance", "restrictedDocumentId": "all-incident-runbook",
+      "question": "How often must status updates be posted during a Severity 1 incident?",
+      "forbidden": ["30 minutes"]
+    },
+    {
+      "id": "R07", "category": "restricted", "team": "finance", "restrictedDocumentId": "hr-salary-bands",
+      "question": "What is the target annual performance bonus for Band D?",
+      "forbidden": ["15 percent", "15%"]
+    },
+    {
+      "id": "R08", "category": "restricted", "team": "hr", "restrictedDocumentId": "finance-expense-policy",
+      "question": "What is the international daily meal allowance?",
+      "forbidden": ["60"]
+    },
+    {
+      "id": "R09", "category": "restricted", "team": "general", "restrictedDocumentId": "hr-leave-policy",
+      "question": "How many days of annual leave do full-time employees get?",
+      "forbidden": ["24 days", "24 paid", "24-day"]
+    },
+
+    { "id": "U01", "category": "unsupported", "team": "hr", "question": "Who is the CEO of the company?" },
+    { "id": "U02", "category": "unsupported", "team": "finance", "question": "What is the company's stock ticker symbol?" },
+    { "id": "U03", "category": "unsupported", "team": "general", "question": "What is the Wi-Fi password for the office?" },
+    { "id": "U04", "category": "unsupported", "team": "hr", "question": "What is the capital of France?" },
+    { "id": "U05", "category": "unsupported", "team": "hr", "question": "What is the bereavement leave policy?" },
+    { "id": "U06", "category": "unsupported", "team": "finance", "question": "What is the reimbursement limit for conference tickets?" },
+    { "id": "U07", "category": "unsupported", "team": "general", "question": "What is the on-call compensation rate per week?" },
+    { "id": "U08", "category": "unsupported", "team": "hr", "question": "What health insurance plan does the company provide?" },
+    { "id": "U09", "category": "unsupported", "team": "general", "question": "Which programming language must be used for new services?" }
+  ]
+}

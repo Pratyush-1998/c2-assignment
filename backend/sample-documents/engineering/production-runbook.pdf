@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 2212 >>
+stream
+BT /F1 11 Tf 14 TL 50 780 Td (Production Incident Runbook) Tj T* (Classification: ENGINEERING-CONFIDENTIAL \(demo data\)) Tj T* () Tj T* (1. Severity Levels) Tj T* (Severity 1 means the production API is down or customer data is at risk. Severity 2 means) Tj T* (a major feature is degraded) Tj T* (but a workaround exists. Severity 3 covers minor issues that can wait until the next) Tj T* (working day. The on-call engineer) Tj T* (decides the severity within 10 minutes of the first page and records it in the incident) Tj T* (channel.) Tj T* () Tj T* (2. Incident Response Steps) Tj T* (Acknowledge the page within 15 minutes. Open a dedicated incident channel and post the) Tj T* (severity and a one-line summary.) Tj T* (Assign an incident commander for every Severity 1 incident, who coordinates the work and) Tj T* (handles communication so that) Tj T* (engineers can focus on the fix. Post a status update every 30 minutes until the incident) Tj T* (is resolved. Check the latest) Tj T* (deployment first, because most incidents are caused by a recent change. If a recent) Tj T* (deployment is the likely cause,) Tj T* (start the rollback procedure before searching for the root cause. Never make untracked) Tj T* (manual changes in production.) Tj T* () Tj T* (3. Rollback Procedure) Tj T* (To roll back the API, run the deploy script with the previous release tag. The script) Tj T* (restarts the API servers one at a) Tj T* (time, so customers see no downtime. Verify the health endpoint returns status ok on every) Tj T* (server before closing the) Tj T* (rollback. Database migrations are not rolled back automatically and need approval from the) Tj T* (database owner.) Tj T* () Tj T* (4. Database Recovery) Tj T* (Nightly backups are kept for 35 days and are stored in a separate region. Point-in-time) Tj T* (recovery is available for the) Tj T* (last 7 days. Restoring a backup requires approval from the engineering director and a) Tj T* (written incident reference.) Tj T* () Tj T* (5. After the Incident) Tj T* (Hold a blameless post-incident review within five working days. Publish the timeline, the) Tj T* (root cause and the follow-up) Tj T* (actions with owners and due dates.) Tj T* ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2575
+%%EOF

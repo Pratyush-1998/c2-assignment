@@ -1,0 +1,14 @@
+# Engineering Onboarding Handbook
+Classification: ENGINEERING-CONFIDENTIAL (demo data)
+
+## Your First Week
+On day one you receive a laptop, accounts for the code repositories and access to the team chat. Ask your onboarding buddy for repository access on day one. By the end of the first week you should have the main project running locally and have opened your first small pull request.
+
+## Development Environment
+Install Node.js 20, Docker Desktop and the company VPN client. Clone the repositories from the internal Git server and copy the example environment file to create your own local configuration. Never commit real credentials or API keys. Use the shared password manager for all secrets, and rotate any key that is accidentally pushed.
+
+## Code Review Rules
+Every change needs at least one approving review from a teammate before it is merged into the main branch. Pull requests should be small, ideally under 400 changed lines, and must include tests for new behaviour. Reviewers aim to respond within one working day. The author is responsible for merging after the checks pass, and a failing pipeline must never be bypassed. Changes to authentication, billing or data deletion need a second reviewer from the security group. Refactoring pull requests should be separated from feature work so that reviewers can follow the intent of each change.
+
+## On-Call Basics
+New engineers join the on-call rotation after three months. The rotation is one week long, and the primary on-call engineer must acknowledge pages within 15 minutes. Use the incident runbook for step-by-step guidance during outages.

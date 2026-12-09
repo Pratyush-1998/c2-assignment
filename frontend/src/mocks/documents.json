@@ -1,0 +1,92 @@
+[
+  {
+    "id": "doc-001",
+    "name": "Employee Leave Policy",
+    "description": "Annual, sick and parental leave rules for all employees.",
+    "department": "Human Resources",
+    "version": "3.2",
+    "lastUpdated": "2026-10-14",
+    "accessStatus": "granted",
+    "teamAccess": ["Human Resources", "Engineering", "Finance", "Legal", "IT Security", "Sales", "Operations"]
+  },
+  {
+    "id": "doc-002",
+    "name": "Remote Work Guidelines",
+    "description": "Eligibility, equipment and security expectations for remote work.",
+    "department": "Human Resources",
+    "version": "2.0",
+    "lastUpdated": "2026-08-02",
+    "accessStatus": "granted",
+    "teamAccess": ["Human Resources", "Engineering", "Finance", "Legal", "IT Security", "Sales", "Operations"]
+  },
+  {
+    "id": "doc-003",
+    "name": "Information Security Policy",
+    "description": "Password, device and data-handling requirements.",
+    "department": "IT Security",
+    "version": "4.1",
+    "lastUpdated": "2026-11-05",
+    "accessStatus": "granted",
+    "teamAccess": ["Human Resources", "Engineering", "Finance", "Legal", "IT Security", "Sales", "Operations"]
+  },
+  {
+    "id": "doc-004",
+    "name": "Expense Reimbursement Procedure",
+    "description": "How to submit, approve and track business expenses.",
+    "department": "Finance",
+    "version": "1.8",
+    "lastUpdated": "2026-09-21",
+    "accessStatus": "granted",
+    "teamAccess": ["Human Resources", "Engineering", "Finance", "Sales", "Operations"]
+  },
+  {
+    "id": "doc-005",
+    "name": "Engineering Onboarding Handbook",
+    "description": "Environment setup, code review rules and on-call basics.",
+    "department": "Engineering",
+    "version": "5.0",
+    "lastUpdated": "2026-11-18",
+    "accessStatus": "granted",
+    "teamAccess": ["Engineering", "IT Security"]
+  },
+  {
+    "id": "doc-006",
+    "name": "Incident Response Runbook",
+    "description": "Step-by-step process for handling production incidents.",
+    "department": "IT Security",
+    "version": "2.3",
+    "lastUpdated": "2026-07-30",
+    "accessStatus": "granted",
+    "teamAccess": ["Engineering", "IT Security", "Operations"]
+  },
+  {
+    "id": "doc-007",
+    "name": "Vendor Contract Templates",
+    "description": "Approved legal templates for vendor agreements.",
+    "department": "Legal",
+    "version": "1.4",
+    "lastUpdated": "2026-06-12",
+    "accessStatus": "restricted",
+    "teamAccess": ["Legal"]
+  },
+  {
+    "id": "doc-008",
+    "name": "FY27 Budget Planning Guide",
+    "description": "Budget timelines, templates and approval flow for next year.",
+    "department": "Finance",
+    "version": "0.9",
+    "lastUpdated": "2026-11-25",
+    "accessStatus": "pending",
+    "teamAccess": ["Finance"]
+  },
+  {
+    "id": "doc-009",
+    "name": "Data Processing Agreement Template",
+    "description": "Standard DPA used with customers and processors.",
+    "department": "Legal",
+    "version": "2.1",
+    "lastUpdated": "2026-05-03",
+    "accessStatus": "restricted",
+    "teamAccess": ["Legal", "Sales"]
+  }
+]

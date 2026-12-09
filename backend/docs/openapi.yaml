@@ -1,0 +1,179 @@
+openapi: 3.0.3
+info:
+  title: Secure Knowledge Assistant API
+  version: 1.0.0
+  description: |
+    Ask questions about company documents. Answers use only documents the caller's team may read.
+    The team is resolved from the API key, never from the request body.
+servers:
+  - url: http://localhost:4000
+paths:
+  /ask:
+    post:
+      summary: Ask a question
+      description: |
+        Runs the LangGraph knowledge agent for the team that owns the API key.
+        One question can take 1-3 minutes on a CPU-only machine.
+      operationId: ask
+      security:
+        - ApiKeyAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/AskRequest"
+            example:
+              question: What is the employee leave policy?
+      responses:
+        "200":
+          description: Answer with citations (empty citations for a greeting).
+          headers:
+            RateLimit:
+              $ref: "#/components/headers/RateLimit"
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AskSuccess"
+              example:
+                success: true
+                answer: Full-time employees receive 20 days of paid annual leave [1].
+                citations:
+                  - documentName: HR Leave Policy
+                    section: Annual Leave
+                    version: "2.1"
+        "400":
+          description: Invalid question or invalid JSON.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+              example:
+                success: false
+                error: '"question" must be a non-empty string of at most 500 characters'
+        "401":
+          description: Missing or wrong API key.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+              example:
+                success: false
+                error: Invalid or missing API key
+        "404":
+          description: |
+            No relevant authorized content. The same response is used whether nothing matched or the
+            content belongs to another team.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/NotFound"
+              example:
+                success: false
+                error: Not found
+                answer: I don't know based on the available knowledge sources.
+                citations: []
+        "413":
+          description: Request body larger than 4 kb.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+        "429":
+          description: Rate limit reached. Wait `Retry-After` seconds.
+          headers:
+            Retry-After:
+              schema:
+                type: integer
+              description: Seconds until the limit resets.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+              example:
+                success: false
+                error: Too many requests. Please try again later.
+        "500":
+          description: Unexpected server error.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+        "503":
+          description: The language model or vector database is unavailable.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Error"
+components:
+  securitySchemes:
+    ApiKeyAuth:
+      type: apiKey
+      in: header
+      name: x-api-key
+      description: Team API key. The team is derived from it.
+  headers:
+    RateLimit:
+      description: Remaining allowance (IETF draft 7 format).
+      schema:
+        type: string
+  schemas:
+    AskRequest:
+      type: object
+      required: [question]
+      properties:
+        question:
+          type: string
+          minLength: 1
+          maxLength: 500
+      description: Other properties (such as `team`) are ignored.
+    Citation:
+      type: object
+      required: [documentName, section, version]
+      properties:
+        documentName:
+          type: string
+        section:
+          type: string
+        version:
+          type: string
+    AskSuccess:
+      type: object
+      required: [success, answer, citations]
+      properties:
+        success:
+          type: boolean
+          enum: [true]
+        answer:
+          type: string
+          description: "[1], [2] ... refer to citations[0], citations[1] ..."
+        citations:
+          type: array
+          items:
+            $ref: "#/components/schemas/Citation"
+    NotFound:
+      type: object
+      required: [success, error, answer, citations]
+      properties:
+        success:
+          type: boolean
+          enum: [false]
+        error:
+          type: string
+          enum: [Not found]
+        answer:
+          type: string
+        citations:
+          type: array
+          maxItems: 0
+          items:
+            $ref: "#/components/schemas/Citation"
+    Error:
+      type: object
+      required: [success, error]
+      properties:
+        success:
+          type: boolean
+          enum: [false]
+        error:
+          type: string

@@ -1,0 +1,25 @@
+{
+  "knowledgeSources": [
+    { "id": "ks-1", "name": "Company Policy Portal", "type": "SharePoint", "documentCount": 3, "status": "connected" },
+    { "id": "ks-2", "name": "Engineering Wiki", "type": "Confluence", "documentCount": 2, "status": "connected" },
+    { "id": "ks-3", "name": "Finance Drive", "type": "Google Drive", "documentCount": 2, "status": "syncing" },
+    { "id": "ks-4", "name": "Legal Vault", "type": "Document Store", "documentCount": 2, "status": "connected" }
+  ],
+  "recentQueries": [
+    { "id": "q-1", "question": "How many days of annual leave do I get?", "askedAt": "2026-12-02T09:42:00", "outcome": "answered" },
+    { "id": "q-2", "question": "What is the process for reporting a security incident?", "askedAt": "2026-12-01T16:10:00", "outcome": "answered" },
+    { "id": "q-3", "question": "What is our parental leave for adoption?", "askedAt": "2026-12-01T11:25:00", "outcome": "unknown" },
+    { "id": "q-4", "question": "Can I claim home internet expenses?", "askedAt": "2026-11-30T14:05:00", "outcome": "answered" }
+  ],
+  "team": {
+    "name": "Platform Engineering",
+    "lead": "Priya Nair",
+    "memberCount": 12,
+    "members": [
+      { "id": "m-1", "name": "Priya Nair", "role": "Engineering Manager" },
+      { "id": "m-2", "name": "Aarav Sharma", "role": "Senior Engineer" },
+      { "id": "m-3", "name": "Rohan Mehta", "role": "DevOps Engineer" },
+      { "id": "m-4", "name": "Sneha Kulkarni", "role": "Backend Engineer" }
+    ]
+  }
+}

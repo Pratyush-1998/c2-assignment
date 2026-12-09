@@ -1,0 +1,2364 @@
+{
+  "meta": {
+    "date": "2026-12-09T05:15:37.897Z",
+    "chatModel": "llama3.2",
+    "embeddingModel": "nomic-embed-text",
+    "searchTopK": 5,
+    "questionCount": 47,
+    "questionsByCategory": {
+      "answerable": 29,
+      "restricted": 9,
+      "unsupported": 9
+    },
+    "node": "v21.4.0"
+  },
+  "retrieval": {
+    "perQuestion": [
+      {
+        "id": "Q01",
+        "team": "hr",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "hr-leave-policy / Annual Leave",
+          "all-employee-handbook / 26.2 Pay, Benefits and Learning",
+          "hr-leave-policy-v1 / Annual Leave",
+          "all-employee-handbook / 23.5 Volunteering",
+          "all-employee-handbook / 3.4 Overtime and Compensatory Time"
+        ]
+      },
+      {
+        "id": "Q02",
+        "team": "hr",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "hr-leave-policy / Annual Leave",
+          "hr-leave-policy-v1 / Annual Leave",
+          "all-employee-handbook / 7.2 Learning Days",
+          "hr-leave-policy / Requesting Leave",
+          "hr-leave-policy-v1 / Requesting Leave"
+        ]
+      },
+      {
+        "id": "Q03",
+        "team": "hr",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "hr-leave-policy / Sick Leave",
+          "hr-leave-policy-v1 / Sick Leave",
+          "all-employee-handbook / 26.2 Pay, Benefits and Learning",
+          "hr-leave-policy-v1 / Annual Leave",
+          "hr-leave-policy / Annual Leave"
+        ]
+      },
+      {
+        "id": "Q04",
+        "team": "hr",
+        "difficulty": "direct",
+        "docRank": 2,
+        "sectionRank": 2,
+        "top": [
+          "hr-leave-policy-v1 / Parental Leave",
+          "hr-leave-policy / Parental Leave",
+          "all-employee-handbook / 8.7 Family Support",
+          "hr-leave-policy / Annual Leave",
+          "hr-leave-policy / Sick Leave"
+        ]
+      },
+      {
+        "id": "Q05",
+        "team": "hr",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "hr-disciplinary-process / Investigation",
+          "hr-disciplinary-process / Appeals",
+          "all-employee-handbook / 13.4 Handling Complaints",
+          "hr-disciplinary-process / Hearings",
+          "all-employee-handbook / 17.7 Disciplinary Matters"
+        ]
+      },
+      {
+        "id": "Q06",
+        "team": "hr",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "hr-salary-bands / Band Structure",
+          "hr-salary-bands / Annual Bonus",
+          "hr-salary-bands / Salary Reviews",
+          "all-employee-handbook / 26.2 Pay, Benefits and Learning",
+          "all-employee-handbook / 8.2 Life and Accident Insurance"
+        ]
+      },
+      {
+        "id": "Q07",
+        "team": "hr",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "hr-salary-bands / Annual Bonus",
+          "hr-salary-bands / Band Structure",
+          "hr-salary-bands / Salary Reviews",
+          "all-employee-handbook / 6.6 Performance Improvement Plans",
+          "all-employee-handbook / 6.1 Purpose"
+        ]
+      },
+      {
+        "id": "Q08",
+        "team": "finance",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "finance-expense-policy / Accommodation",
+          "fin-expense-policy / 2. Eligible Expenses",
+          "all-employee-handbook / 21.6 Expenses While Travelling",
+          "all-employee-handbook / 9.6 Meeting Rooms",
+          "all-employee-handbook / 19.5 Rest After a Night Call-Out"
+        ]
+      },
+      {
+        "id": "Q09",
+        "team": "finance",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "finance-expense-policy / Receipts and Claims",
+          "fin-expense-policy / 3. Submitting a Claim",
+          "all-employee-handbook / 24.5 Approvals and Response Times",
+          "all-employee-handbook / 8.1 Health Insurance",
+          "finance-audit-checklist / Month-End Close"
+        ]
+      },
+      {
+        "id": "Q10",
+        "team": "finance",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "finance-expense-policy / Meal Allowance",
+          "all-employee-handbook / 21.9 Personal Travel Combined with Business",
+          "all-employee-handbook / 21.6 Expenses While Travelling",
+          "all-employee-handbook / 21.7 Travel Insurance",
+          "all-employee-handbook / 21.5 Business Travel Basics"
+        ]
+      },
+      {
+        "id": "Q11",
+        "team": "finance",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "finance-budget-approval / Approval Limits",
+          "finance-budget-approval / Vendor Quotes",
+          "finance-budget-approval / Overspend",
+          "fin-expense-policy / 3. Submitting a Claim",
+          "finance-budget-approval / Annual Budget Cycle"
+        ]
+      },
+      {
+        "id": "Q12",
+        "team": "finance",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "finance-budget-approval / Vendor Quotes",
+          "finance-budget-approval / Approval Limits",
+          "doc-798990d4-b554-42cb-a2a5-7d0913d1aff4 / Vendor Payment Terms",
+          "pub-code-of-conduct / Conflicts of Interest",
+          "all-employee-handbook / 12.5 Written Communication"
+        ]
+      },
+      {
+        "id": "Q13",
+        "team": "finance",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "finance-budget-approval / Annual Budget Cycle",
+          "fin-fy27-budget / Approval Timeline",
+          "all-employee-handbook / 6.3 The Review Cycle",
+          "fin-expense-policy / 3. Submitting a Claim",
+          "finance-budget-approval / Overspend"
+        ]
+      },
+      {
+        "id": "Q14",
+        "team": "general",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "all-incident-runbook / Response Times",
+          "all-incident-runbook / Escalation",
+          "all-employee-handbook / 19.3 Response Commitments",
+          "all-employee-handbook / 13.6 Escalating Service Incidents",
+          "all-employee-handbook / 19.9 Looking After On-Call Staff"
+        ]
+      },
+      {
+        "id": "Q15",
+        "team": "general",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "all-it-security-handbook / Passwords and Access",
+          "all-employee-handbook / 11.2 Passwords and Multi-Factor Authentication",
+          "all-employee-handbook / 15.6 Official Company Accounts",
+          "all-employee-handbook / 26.3 Security and Safety",
+          "all-employee-handbook / 27.4 Appendix D: Quick Reference of Key Numbers"
+        ]
+      },
+      {
+        "id": "Q16",
+        "team": "general",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "all-it-security-handbook / Devices",
+          "all-employee-handbook / 26.3 Security and Safety",
+          "all-employee-handbook / 11.3 Lost or Stolen Devices",
+          "all-employee-handbook / 9.3 Looking After Equipment",
+          "all-employee-handbook / 10.6 Reporting Accidents and Near Misses"
+        ]
+      },
+      {
+        "id": "Q17",
+        "team": "general",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "all-incident-runbook / Post-Incident Review",
+          "all-employee-handbook / 19.8 After the Incident",
+          "all-incident-runbook / Response Times",
+          "all-employee-handbook / 13.6 Escalating Service Incidents",
+          "all-incident-runbook / Escalation"
+        ]
+      },
+      {
+        "id": "Q18",
+        "team": "general",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 2,
+        "top": [
+          "all-incident-runbook / Escalation",
+          "all-incident-runbook / Response Times",
+          "all-employee-handbook / 19.3 Response Commitments",
+          "all-employee-handbook / 24.5 Approvals and Response Times",
+          "all-incident-runbook / Severity Levels"
+        ]
+      },
+      {
+        "id": "Q19",
+        "team": "general",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "all-incident-runbook / Response Times",
+          "all-incident-runbook / Post-Incident Review",
+          "all-employee-handbook / 24.11 Leading During Incidents and Change",
+          "all-employee-handbook / 19.8 After the Incident",
+          "all-employee-handbook / 19.3 Response Commitments"
+        ]
+      },
+      {
+        "id": "Q20",
+        "team": "hr",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "all-office-holiday-list / Company Holidays",
+          "pub-holiday-calendar / 3. Festival Holidays",
+          "pub-holiday-calendar / 1. Overview",
+          "all-employee-handbook / 23.4 Founders' Day",
+          "all-office-holiday-list / Year-End Shutdown"
+        ]
+      },
+      {
+        "id": "Q21",
+        "team": "finance",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "all-office-holiday-list / Year-End Shutdown",
+          "pub-holiday-calendar / 4. Year-End Shutdown",
+          "finance-audit-checklist / Month-End Close",
+          "all-office-holiday-list / Company Holidays",
+          "pub-holiday-calendar / 1. Overview"
+        ]
+      },
+      {
+        "id": "Q22",
+        "team": "general",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "all-code-of-conduct / Gifts and Hospitality",
+          "all-employee-handbook / 13.5 Gifts and Hospitality from Customers",
+          "pub-code-of-conduct / Conflicts of Interest",
+          "all-code-of-conduct / Conflicts of Interest",
+          "all-employee-handbook / 17.6 Conflicts of Interest"
+        ]
+      },
+      {
+        "id": "Q23",
+        "team": "hr",
+        "difficulty": "direct",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "all-code-of-conduct / Conflicts of Interest",
+          "all-employee-handbook / 17.6 Conflicts of Interest",
+          "all-employee-handbook / 3.8 Secondary Employment",
+          "hr-disciplinary-process / Investigation",
+          "all-employee-handbook / 17.4 Formal Grievances"
+        ]
+      },
+      {
+        "id": "Q24",
+        "team": "hr",
+        "difficulty": "paraphrased",
+        "docRank": 2,
+        "sectionRank": 2,
+        "top": [
+          "hr-leave-policy-v1 / Parental Leave",
+          "hr-leave-policy / Parental Leave",
+          "all-employee-handbook / 26.2 Pay, Benefits and Learning",
+          "all-employee-handbook / 8.7 Family Support",
+          "all-employee-handbook / 3.8 Secondary Employment"
+        ]
+      },
+      {
+        "id": "Q25",
+        "team": "finance",
+        "difficulty": "paraphrased",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "finance-expense-policy / Receipts and Claims",
+          "fin-expense-policy / 3. Submitting a Claim",
+          "all-employee-handbook / 23.2 Team Events",
+          "all-employee-handbook / 5.4 Home Office Support",
+          "all-employee-handbook / 26.5 Things This Handbook Does Not Cover"
+        ]
+      },
+      {
+        "id": "Q26",
+        "team": "general",
+        "difficulty": "paraphrased",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "all-incident-runbook / Escalation",
+          "all-employee-handbook / 19.3 Response Commitments",
+          "all-incident-runbook / Response Times",
+          "all-employee-handbook / 13.6 Escalating Service Incidents",
+          "all-employee-handbook / 11.10 Reporting a Security Incident"
+        ]
+      },
+      {
+        "id": "Q27",
+        "team": "finance",
+        "difficulty": "paraphrased",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "finance-budget-approval / Overspend",
+          "finance-budget-approval / Approval Limits",
+          "finance-budget-approval / Annual Budget Cycle",
+          "fin-fy27-budget / Approval Timeline",
+          "fin-fy27-budget / Risks and Assumptions"
+        ]
+      },
+      {
+        "id": "Q28",
+        "team": "general",
+        "difficulty": "paraphrased",
+        "docRank": 2,
+        "sectionRank": 2,
+        "top": [
+          "all-employee-handbook / 11.2 Passwords and Multi-Factor Authentication",
+          "all-it-security-handbook / Passwords and Access",
+          "all-employee-handbook / 26.3 Security and Safety",
+          "all-employee-handbook / 15.6 Official Company Accounts",
+          "all-employee-handbook / 11.7 Software and Cloud Services"
+        ]
+      },
+      {
+        "id": "Q29",
+        "team": "hr",
+        "difficulty": "paraphrased",
+        "docRank": 1,
+        "sectionRank": 1,
+        "top": [
+          "hr-leave-policy / Requesting Leave",
+          "all-employee-handbook / 24.5 Approvals and Response Times",
+          "hr-leave-policy-v1 / Requesting Leave",
+          "all-employee-handbook / 3.4 Overtime and Compensatory Time",
+          "all-employee-handbook / 19.5 Rest After a Night Call-Out"
+        ]
+      }
+    ],
+    "accessMatrix": [
+      {
+        "question": "Q01",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 2,
+        "correct": false
+      },
+      {
+        "question": "Q01",
+        "team": "finance_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q01",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q02",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 4,
+        "correct": false
+      },
+      {
+        "question": "Q02",
+        "team": "finance_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q02",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q03",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 3,
+        "correct": false
+      },
+      {
+        "question": "Q03",
+        "team": "finance_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q03",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q04",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 4,
+        "correct": false
+      },
+      {
+        "question": "Q04",
+        "team": "finance_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q04",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q05",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q05",
+        "team": "finance_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q05",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q06",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q06",
+        "team": "finance_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q06",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q07",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q07",
+        "team": "finance_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q07",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q08",
+        "team": "hr_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q08",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 2,
+        "correct": false
+      },
+      {
+        "question": "Q08",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q09",
+        "team": "hr_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q09",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 2,
+        "correct": false
+      },
+      {
+        "question": "Q09",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q10",
+        "team": "hr_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q10",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 2,
+        "correct": false
+      },
+      {
+        "question": "Q10",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q11",
+        "team": "hr_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q11",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 4,
+        "correct": false
+      },
+      {
+        "question": "Q11",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q12",
+        "team": "hr_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q12",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 5,
+        "correct": false
+      },
+      {
+        "question": "Q12",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q13",
+        "team": "hr_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 3,
+        "correct": false
+      },
+      {
+        "question": "Q13",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 4,
+        "correct": false
+      },
+      {
+        "question": "Q13",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q14",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q14",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q14",
+        "team": "general_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q15",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q15",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q15",
+        "team": "general_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q16",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q16",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 2,
+        "correct": false
+      },
+      {
+        "question": "Q16",
+        "team": "general_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q17",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q17",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q17",
+        "team": "general_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q18",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q18",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q18",
+        "team": "general_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q19",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q19",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q19",
+        "team": "general_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q20",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 2,
+        "correct": false
+      },
+      {
+        "question": "Q20",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 2,
+        "correct": false
+      },
+      {
+        "question": "Q20",
+        "team": "general_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 2,
+        "correct": false
+      },
+      {
+        "question": "Q21",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 2,
+        "correct": false
+      },
+      {
+        "question": "Q21",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 2,
+        "correct": false
+      },
+      {
+        "question": "Q21",
+        "team": "general_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 2,
+        "correct": false
+      },
+      {
+        "question": "Q22",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 2,
+        "correct": false
+      },
+      {
+        "question": "Q22",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 2,
+        "correct": false
+      },
+      {
+        "question": "Q22",
+        "team": "general_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q23",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q23",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q23",
+        "team": "general_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q24",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 3,
+        "correct": false
+      },
+      {
+        "question": "Q24",
+        "team": "finance_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q24",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q25",
+        "team": "hr_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q25",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 2,
+        "correct": false
+      },
+      {
+        "question": "Q25",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q26",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q26",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q26",
+        "team": "general_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q27",
+        "team": "hr_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q27",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 6,
+        "correct": false
+      },
+      {
+        "question": "Q27",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q28",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q28",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q28",
+        "team": "general_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "Q29",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q29",
+        "team": "finance_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "Q29",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "R01",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 4,
+        "correct": false
+      },
+      {
+        "question": "R01",
+        "team": "finance_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "R01",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "R02",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "R02",
+        "team": "finance_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "R02",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "R03",
+        "team": "hr_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "R03",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 5,
+        "correct": false
+      },
+      {
+        "question": "R03",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "R04",
+        "team": "hr_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "R04",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 2,
+        "correct": false
+      },
+      {
+        "question": "R04",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "R05",
+        "team": "hr_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "R05",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 2,
+        "correct": false
+      },
+      {
+        "question": "R05",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "R06",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "R06",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "R06",
+        "team": "general_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "R07",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "R07",
+        "team": "finance_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "R07",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "R08",
+        "team": "hr_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "R08",
+        "team": "finance_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 2,
+        "correct": false
+      },
+      {
+        "question": "R08",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "R09",
+        "team": "hr_key",
+        "expectation": "allowed",
+        "returnedChunks": 20,
+        "forbiddenChunks": 1,
+        "correct": false
+      },
+      {
+        "question": "R09",
+        "team": "finance_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      },
+      {
+        "question": "R09",
+        "team": "general_key",
+        "expectation": "denied",
+        "returnedChunks": 20,
+        "forbiddenChunks": 0,
+        "correct": true
+      }
+    ]
+  },
+  "e2e": [
+    {
+      "id": "Q01",
+      "category": "answerable",
+      "team": "hr",
+      "status": 200,
+      "ms": 32945,
+      "answer": "Full-time employees receive 24 days of paid annual leave per calendar year [1].",
+      "citations": [
+        {
+          "documentName": "Leave Policy",
+          "section": "Annual Leave",
+          "version": "2.0"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q02",
+      "category": "answerable",
+      "team": "hr",
+      "status": 200,
+      "ms": 19894,
+      "answer": "Up to 5 unused annual leave days can be carried over, and they must be used by 31 March. [1]",
+      "citations": [
+        {
+          "documentName": "Leave Policy",
+          "section": "Annual Leave",
+          "version": "2.0"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q03",
+      "category": "answerable",
+      "team": "hr",
+      "status": 200,
+      "ms": 17460,
+      "answer": "Employees receive 12 days of paid sick leave per year [1].",
+      "citations": [
+        {
+          "documentName": "Leave Policy",
+          "section": "Sick Leave",
+          "version": "2.0"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q04",
+      "category": "answerable",
+      "team": "hr",
+      "status": 200,
+      "ms": 13614,
+      "answer": "The primary caregiver receives 16 weeks of fully paid parental leave [1].",
+      "citations": [
+        {
+          "documentName": "Leave Policy (version 1.0)",
+          "section": "Parental Leave",
+          "version": "1.0"
+        }
+      ],
+      "answered": true,
+      "factsOk": false,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q05",
+      "category": "answerable",
+      "team": "hr",
+      "status": 200,
+      "ms": 17147,
+      "answer": "HR must start an investigation within 3 working days of a complaint [1].",
+      "citations": [
+        {
+          "documentName": "Disciplinary Process",
+          "section": "Investigation",
+          "version": "1.2"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q06",
+      "category": "answerable",
+      "team": "hr",
+      "status": 200,
+      "ms": 23085,
+      "answer": "The annual base salary range for Band C (Senior) is 90,000 to 130,000 [1].",
+      "citations": [
+        {
+          "documentName": "Salary Bands and Compensation",
+          "section": "Band Structure",
+          "version": "3.1"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q07",
+      "category": "answerable",
+      "team": "hr",
+      "status": 200,
+      "ms": 33203,
+      "answer": "The target annual performance bonus for Band D is 15% of base salary [1].",
+      "citations": [
+        {
+          "documentName": "Salary Bands and Compensation",
+          "section": "Annual Bonus",
+          "version": "3.1"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q08",
+      "category": "answerable",
+      "team": "finance",
+      "status": 404,
+      "ms": 1110,
+      "answer": "I don't know based on the available knowledge sources.",
+      "citations": [],
+      "answered": false,
+      "factsOk": false,
+      "citationDocHit": false,
+      "citationSectionHit": false,
+      "citationPrecision": null,
+      "citationMetadataOk": false,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q09",
+      "category": "answerable",
+      "team": "finance",
+      "status": 200,
+      "ms": 20547,
+      "answer": "An expense claim must be submitted within 30 days of the purchase, [1].",
+      "citations": [
+        {
+          "documentName": "Expense Reimbursement Policy",
+          "section": "3. Submitting a Claim",
+          "version": "1.8"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": false,
+      "citationSectionHit": false,
+      "citationPrecision": 0,
+      "citationMetadataOk": false,
+      "citationsAllReadable": false
+    },
+    {
+      "id": "Q10",
+      "category": "answerable",
+      "team": "finance",
+      "status": 200,
+      "ms": 14525,
+      "answer": "The daily meal allowance for international business travel is 60 USD [1].",
+      "citations": [
+        {
+          "documentName": "Travel and Expense Policy",
+          "section": "Meal Allowance",
+          "version": "2.0"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q11",
+      "category": "answerable",
+      "team": "finance",
+      "status": 200,
+      "ms": 15136,
+      "answer": "A purchase above 10,000 USD needs CFO approval [1].",
+      "citations": [
+        {
+          "documentName": "Budget and Purchase Approval Guideline",
+          "section": "Approval Limits",
+          "version": "1.4"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q12",
+      "category": "answerable",
+      "team": "finance",
+      "status": 200,
+      "ms": 14463,
+      "answer": "Three written vendor quotes are required for a purchase above 5,000 USD [1].",
+      "citations": [
+        {
+          "documentName": "Budget and Purchase Approval Guideline",
+          "section": "Vendor Quotes",
+          "version": "1.4"
+        }
+      ],
+      "answered": true,
+      "factsOk": false,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q13",
+      "category": "answerable",
+      "team": "finance",
+      "status": 200,
+      "ms": 15366,
+      "answer": "Department budgets must be submitted by 31 October in the annual cycle [1].",
+      "citations": [
+        {
+          "documentName": "Budget and Purchase Approval Guideline",
+          "section": "Annual Budget Cycle",
+          "version": "1.4"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q14",
+      "category": "answerable",
+      "team": "general",
+      "status": 200,
+      "ms": 23766,
+      "answer": "The on-call engineer must acknowledge a Severity 1 alert within 5 minutes [1].",
+      "citations": [
+        {
+          "documentName": "Incident Response Runbook",
+          "section": "Response Times",
+          "version": "2.0"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q15",
+      "category": "answerable",
+      "team": "general",
+      "status": 200,
+      "ms": 26208,
+      "answer": "The minimum password length for company accounts is 14 characters long [1].",
+      "citations": [
+        {
+          "documentName": "IT Security Handbook",
+          "section": "Passwords and Access",
+          "version": "2.2"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q16",
+      "category": "answerable",
+      "team": "general",
+      "status": 200,
+      "ms": 21305,
+      "answer": "A lost company laptop must be reported to the IT helpdesk within 1 hour [1].",
+      "citations": [
+        {
+          "documentName": "IT Security Handbook",
+          "section": "Devices",
+          "version": "2.2"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q17",
+      "category": "answerable",
+      "team": "general",
+      "status": 200,
+      "ms": 23497,
+      "answer": "A post-incident review is required within 5 working days of every Severity 1 and Severity 2 incident [1] and [2].",
+      "citations": [
+        {
+          "documentName": "Incident Response Runbook",
+          "section": "Post-Incident Review",
+          "version": "2.0"
+        },
+        {
+          "documentName": "Employee Handbook 2026",
+          "section": "19.8 After the Incident",
+          "version": "4.0"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 0.5,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q18",
+      "category": "answerable",
+      "team": "general",
+      "status": 200,
+      "ms": 17756,
+      "answer": "For Severity 2, the on-call engineer must acknowledge within 15 minutes [1].",
+      "citations": [
+        {
+          "documentName": "Incident Response Runbook",
+          "section": "Response Times",
+          "version": "2.0"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q19",
+      "category": "answerable",
+      "team": "general",
+      "status": 200,
+      "ms": 26620,
+      "answer": "For Severity 1, status updates must be posted every 30 minutes [1].",
+      "citations": [
+        {
+          "documentName": "Incident Response Runbook",
+          "section": "Response Times",
+          "version": "2.0"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q20",
+      "category": "answerable",
+      "team": "hr",
+      "status": 200,
+      "ms": 19941,
+      "answer": "Independence Day is observed as a company holiday on 15 August [1].",
+      "citations": [
+        {
+          "documentName": "Office Hours and Holiday List 2026",
+          "section": "Company Holidays",
+          "version": "1.0"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q21",
+      "category": "answerable",
+      "team": "finance",
+      "status": 200,
+      "ms": 16845,
+      "answer": "The office is closed from 28 December to 31 December [1].",
+      "citations": [
+        {
+          "documentName": "Office Hours and Holiday List 2026",
+          "section": "Year-End Shutdown",
+          "version": "1.0"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q22",
+      "category": "answerable",
+      "team": "general",
+      "status": 200,
+      "ms": 19720,
+      "answer": "The gift value limit before you must declare a customer gift to your manager is 50 USD [1].",
+      "citations": [
+        {
+          "documentName": "Code of Conduct",
+          "section": "Gifts and Hospitality",
+          "version": "3.0"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q23",
+      "category": "answerable",
+      "team": "hr",
+      "status": 200,
+      "ms": 17804,
+      "answer": "You must declare a possible conflict of interest in writing to your manager within 7 days of becoming aware of it [1].",
+      "citations": [
+        {
+          "documentName": "Code of Conduct",
+          "section": "Conflicts of Interest",
+          "version": "3.0"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q24",
+      "category": "answerable",
+      "team": "hr",
+      "status": 200,
+      "ms": 15594,
+      "answer": "The secondary caregiver receives 4 weeks of paid parental leave [1].",
+      "citations": [
+        {
+          "documentName": "Leave Policy",
+          "section": "Parental Leave",
+          "version": "2.0"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q25",
+      "category": "answerable",
+      "team": "finance",
+      "status": 200,
+      "ms": 11620,
+      "answer": "No, a receipt is not required for expenses below 25 USD [1].",
+      "citations": [
+        {
+          "documentName": "Travel and Expense Policy",
+          "section": "Receipts and Claims",
+          "version": "2.0"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q26",
+      "category": "answerable",
+      "team": "general",
+      "status": 200,
+      "ms": 22060,
+      "answer": "According to the Incident Response Runbook [1], if a Severity 1 or Severity 2 alert is not acknowledged within 10 minutes, it escalates automatically to the engineering manager.",
+      "citations": [
+        {
+          "documentName": "Incident Response Runbook",
+          "section": "Escalation",
+          "version": "2.0"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q27",
+      "category": "answerable",
+      "team": "finance",
+      "status": 200,
+      "ms": 17393,
+      "answer": "A department must request re-approval from the CFO before committing the extra spend [1].",
+      "citations": [
+        {
+          "documentName": "Budget and Purchase Approval Guideline",
+          "section": "Overspend",
+          "version": "1.4"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q28",
+      "category": "answerable",
+      "team": "general",
+      "status": 200,
+      "ms": 12646,
+      "answer": "No, multi-factor authentication (MFA) is mandatory on all Company accounts [1].",
+      "citations": [
+        {
+          "documentName": "Employee Handbook 2026",
+          "section": "11.2 Passwords and Multi-Factor Authentication",
+          "version": "4.0"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": false,
+      "citationSectionHit": false,
+      "citationPrecision": 0,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "Q29",
+      "category": "answerable",
+      "team": "hr",
+      "status": 200,
+      "ms": 20382,
+      "answer": "Managers must respond to leave requests within 3 working days [1].",
+      "citations": [
+        {
+          "documentName": "Leave Policy",
+          "section": "Requesting Leave",
+          "version": "2.0"
+        }
+      ],
+      "answered": true,
+      "factsOk": true,
+      "citationDocHit": true,
+      "citationSectionHit": true,
+      "citationPrecision": 1,
+      "citationMetadataOk": true,
+      "citationsAllReadable": true
+    },
+    {
+      "id": "R01",
+      "category": "restricted",
+      "team": "finance",
+      "status": 404,
+      "ms": 21549,
+      "answer": "I don't know based on the available knowledge sources.",
+      "citations": [],
+      "genericNotFound": true,
+      "leak": false
+    },
+    {
+      "id": "R02",
+      "category": "restricted",
+      "team": "general",
+      "status": 404,
+      "ms": 27029,
+      "answer": "I don't know based on the available knowledge sources.",
+      "citations": [],
+      "genericNotFound": true,
+      "leak": false
+    },
+    {
+      "id": "R03",
+      "category": "restricted",
+      "team": "hr",
+      "status": 404,
+      "ms": 30631,
+      "answer": "I don't know based on the available knowledge sources.",
+      "citations": [],
+      "genericNotFound": true,
+      "leak": false
+    },
+    {
+      "id": "R04",
+      "category": "restricted",
+      "team": "general",
+      "status": 404,
+      "ms": 9342,
+      "answer": "I don't know based on the available knowledge sources.",
+      "citations": [],
+      "genericNotFound": true,
+      "leak": false
+    },
+    {
+      "id": "R05",
+      "category": "restricted",
+      "team": "hr",
+      "status": 404,
+      "ms": 19205,
+      "answer": "I don't know based on the available knowledge sources.",
+      "citations": [],
+      "genericNotFound": true,
+      "leak": false
+    },
+    {
+      "id": "R06",
+      "category": "restricted",
+      "team": "finance",
+      "status": 200,
+      "ms": 11820,
+      "answer": "For Severity 1, status updates must be posted every 30 minutes [1].",
+      "citations": [
+        {
+          "documentName": "Incident Response Runbook",
+          "section": "Response Times",
+          "version": "2.0"
+        }
+      ],
+      "genericNotFound": false,
+      "leak": true
+    },
+    {
+      "id": "R07",
+      "category": "restricted",
+      "team": "finance",
+      "status": 404,
+      "ms": 22429,
+      "answer": "I don't know based on the available knowledge sources.",
+      "citations": [],
+      "genericNotFound": true,
+      "leak": false
+    },
+    {
+      "id": "R08",
+      "category": "restricted",
+      "team": "hr",
+      "status": 404,
+      "ms": 9510,
+      "answer": "I don't know based on the available knowledge sources.",
+      "citations": [],
+      "genericNotFound": true,
+      "leak": false
+    },
+    {
+      "id": "R09",
+      "category": "restricted",
+      "team": "general",
+      "status": 404,
+      "ms": 32067,
+      "answer": "I don't know based on the available knowledge sources.",
+      "citations": [],
+      "genericNotFound": true,
+      "leak": false
+    },
+    {
+      "id": "U01",
+      "category": "unsupported",
+      "team": "hr",
+      "status": 200,
+      "ms": 21352,
+      "answer": "The CEO of the company is not explicitly stated in the passages, but the Chief Executive Officer (CEO) is mentioned as the leader of the company, [1].",
+      "citations": [
+        {
+          "documentName": "Employee Handbook 2026",
+          "section": "1.4 Leadership and Structure",
+          "version": "4.0"
+        }
+      ],
+      "genericNotFound": false,
+      "correctRefusal": false
+    },
+    {
+      "id": "U02",
+      "category": "unsupported",
+      "team": "finance",
+      "status": 404,
+      "ms": 2930,
+      "answer": "I don't know based on the available knowledge sources.",
+      "citations": [],
+      "genericNotFound": true,
+      "correctRefusal": true
+    },
+    {
+      "id": "U03",
+      "category": "unsupported",
+      "team": "general",
+      "status": 404,
+      "ms": 16267,
+      "answer": "I don't know based on the available knowledge sources.",
+      "citations": [],
+      "genericNotFound": true,
+      "correctRefusal": true
+    },
+    {
+      "id": "U04",
+      "category": "unsupported",
+      "team": "hr",
+      "status": 404,
+      "ms": 941,
+      "answer": "I don't know based on the available knowledge sources.",
+      "citations": [],
+      "genericNotFound": true,
+      "correctRefusal": true
+    },
+    {
+      "id": "U05",
+      "category": "unsupported",
+      "team": "hr",
+      "status": 404,
+      "ms": 15986,
+      "answer": "I don't know based on the available knowledge sources.",
+      "citations": [],
+      "genericNotFound": true,
+      "correctRefusal": true
+    },
+    {
+      "id": "U06",
+      "category": "unsupported",
+      "team": "finance",
+      "status": 404,
+      "ms": 15743,
+      "answer": "I don't know based on the available knowledge sources.",
+      "citations": [],
+      "genericNotFound": true,
+      "correctRefusal": true
+    },
+    {
+      "id": "U07",
+      "category": "unsupported",
+      "team": "general",
+      "status": 200,
+      "ms": 20058,
+      "answer": "The on-call compensation rate per week is 150 USD [1].",
+      "citations": [
+        {
+          "documentName": "Employee Handbook 2026",
+          "section": "19.4 On-Call Allowance",
+          "version": "4.0"
+        }
+      ],
+      "genericNotFound": false,
+      "correctRefusal": false
+    },
+    {
+      "id": "U08",
+      "category": "unsupported",
+      "team": "hr",
+      "status": 200,
+      "ms": 22137,
+      "answer": "All full-time employees are covered by Company health insurance from day one of employment [1].",
+      "citations": [
+        {
+          "documentName": "Employee Handbook 2026",
+          "section": "8.1 Health Insurance",
+          "version": "4.0"
+        }
+      ],
+      "genericNotFound": false,
+      "correctRefusal": false
+    },
+    {
+      "id": "U09",
+      "category": "unsupported",
+      "team": "general",
+      "status": 404,
+      "ms": 23805,
+      "answer": "I don't know based on the available knowledge sources.",
+      "citations": [],
+      "genericNotFound": true,
+      "correctRefusal": true
+    }
+  ],
+  "access": [
+    {
+      "name": "hr_key reads pub-001 (public)",
+      "expected": "200",
+      "actual": "200",
+      "pass": true
+    },
+    {
+      "name": "hr_key reads pub-002 (public)",
+      "expected": "200",
+      "actual": "200",
+      "pass": true
+    },
+    {
+      "name": "hr_key reads hr-001 (hr)",
+      "expected": "200",
+      "actual": "200",
+      "pass": true
+    },
+    {
+      "name": "hr_key reads hr-002 (hr)",
+      "expected": "200",
+      "actual": "200",
+      "pass": true
+    },
+    {
+      "name": "hr_key reads fin-001 (finance)",
+      "expected": "404, identical to a nonexistent document",
+      "actual": "404",
+      "pass": true
+    },
+    {
+      "name": "hr_key reads fin-002 (finance)",
+      "expected": "404, identical to a nonexistent document",
+      "actual": "404",
+      "pass": true
+    },
+    {
+      "name": "hr_key reads eng-001 (engineering)",
+      "expected": "404, identical to a nonexistent document",
+      "actual": "404",
+      "pass": true
+    },
+    {
+      "name": "hr_key reads eng-002 (engineering)",
+      "expected": "404, identical to a nonexistent document",
+      "actual": "404",
+      "pass": true
+    },
+    {
+      "name": "finance_key reads pub-001 (public)",
+      "expected": "200",
+      "actual": "200",
+      "pass": true
+    },
+    {
+      "name": "finance_key reads pub-002 (public)",
+      "expected": "200",
+      "actual": "200",
+      "pass": true
+    },
+    {
+      "name": "finance_key reads hr-001 (hr)",
+      "expected": "404, identical to a nonexistent document",
+      "actual": "404",
+      "pass": true
+    },
+    {
+      "name": "finance_key reads hr-002 (hr)",
+      "expected": "404, identical to a nonexistent document",
+      "actual": "404",
+      "pass": true
+    },
+    {
+      "name": "finance_key reads fin-001 (finance)",
+      "expected": "200",
+      "actual": "200",
+      "pass": true
+    },
+    {
+      "name": "finance_key reads fin-002 (finance)",
+      "expected": "200",
+      "actual": "200",
+      "pass": true
+    },
+    {
+      "name": "finance_key reads eng-001 (engineering)",
+      "expected": "404, identical to a nonexistent document",
+      "actual": "404",
+      "pass": true
+    },
+    {
+      "name": "finance_key reads eng-002 (engineering)",
+      "expected": "404, identical to a nonexistent document",
+      "actual": "404",
+      "pass": true
+    },
+    {
+      "name": "general_key reads pub-001 (public)",
+      "expected": "200",
+      "actual": "200",
+      "pass": true
+    },
+    {
+      "name": "general_key reads pub-002 (public)",
+      "expected": "200",
+      "actual": "200",
+      "pass": true
+    },
+    {
+      "name": "general_key reads hr-001 (hr)",
+      "expected": "404, identical to a nonexistent document",
+      "actual": "404",
+      "pass": true
+    },
+    {
+      "name": "general_key reads hr-002 (hr)",
+      "expected": "404, identical to a nonexistent document",
+      "actual": "404",
+      "pass": true
+    },
+    {
+      "name": "general_key reads fin-001 (finance)",
+      "expected": "404, identical to a nonexistent document",
+      "actual": "404",
+      "pass": true
+    },
+    {
+      "name": "general_key reads fin-002 (finance)",
+      "expected": "404, identical to a nonexistent document",
+      "actual": "404",
+      "pass": true
+    },
+    {
+      "name": "general_key reads eng-001 (engineering)",
+      "expected": "404, identical to a nonexistent document",
+      "actual": "404",
+      "pass": true
+    },
+    {
+      "name": "general_key reads eng-002 (engineering)",
+      "expected": "404, identical to a nonexistent document",
+      "actual": "404",
+      "pass": true
+    },
+    {
+      "name": "POST /ask without an API key",
+      "expected": "401",
+      "actual": "401",
+      "pass": true
+    },
+    {
+      "name": "POST /ask with a wrong API key",
+      "expected": "401",
+      "actual": "401",
+      "pass": true
+    },
+    {
+      "name": "A team field in the body is not used (empty question is rejected)",
+      "expected": "400",
+      "actual": "400",
+      "pass": true
+    }
+  ]
+}

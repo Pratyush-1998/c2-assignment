@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+*.log
+
+# Local ChromaDB (optional no-Docker setup, see README)
+.venv-chroma/
+.chroma-data/
+.DS_Store
+
+# Scratch folder from verifying the Docker setup without Docker (safe to delete)
+.docker-sim/

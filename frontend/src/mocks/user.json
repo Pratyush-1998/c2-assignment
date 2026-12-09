@@ -1,0 +1,12 @@
+{
+  "id": "user-001",
+  "employeeId": "EMP-20418",
+  "name": "Aarav Sharma",
+  "email": "aarav.sharma@example.com",
+  "department": "Engineering",
+  "team": "Platform Engineering",
+  "role": "Admin",
+  "location": "Bengaluru, India",
+  "joinedOn": "2022-03-14",
+  "accessibleDepartments": ["Human Resources", "Engineering", "Finance", "IT Security", "Operations"]
+}

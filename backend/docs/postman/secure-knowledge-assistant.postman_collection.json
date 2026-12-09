@@ -1,0 +1,150 @@
+{
+  "info": {
+    "name": "Secure Knowledge Assistant",
+    "description": "Requests for POST /ask. Set the `apiKey` collection variable (current value only) to a team key from backend/.env. Answers can take 1-3 minutes on a CPU-only machine, so the Postman request timeout should be at least 240000 ms.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "apikey",
+    "apikey": [
+      { "key": "key", "value": "x-api-key", "type": "string" },
+      { "key": "value", "value": "{{apiKey}}", "type": "string" },
+      { "key": "in", "value": "header", "type": "string" }
+    ]
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:4000", "type": "string" },
+    { "key": "apiKey", "value": "", "type": "secret" }
+  ],
+  "item": [
+    {
+      "name": "Ask: leave policy (200 with citations, HR key)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test('success with an answer', () => {",
+              "  pm.expect(body.success).to.eql(true);",
+              "  pm.expect(body.answer).to.be.a('string').and.not.empty;",
+              "});",
+              "pm.test('citations have documentName, section and version only', () => {",
+              "  pm.expect(body.citations).to.be.an('array').and.not.empty;",
+              "  body.citations.forEach(c => pm.expect(Object.keys(c).sort()).to.eql(['documentName', 'section', 'version']));",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"question\": \"What is the employee leave policy?\"\n}" },
+        "url": { "raw": "{{baseUrl}}/ask", "host": ["{{baseUrl}}"], "path": ["ask"] }
+      }
+    },
+    {
+      "name": "Ask: content of another team (404 generic not-found, HR key)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 404', () => pm.response.to.have.status(404));",
+              "pm.test('generic not-found body', () => {",
+              "  pm.expect(pm.response.json()).to.eql({",
+              "    success: false,",
+              "    error: 'Not found',",
+              "    answer: \"I don't know based on the available knowledge sources.\",",
+              "    citations: []",
+              "  });",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"question\": \"What is the engineering on-call rotation?\"\n}" },
+        "url": { "raw": "{{baseUrl}}/ask", "host": ["{{baseUrl}}"], "path": ["ask"] }
+      }
+    },
+    {
+      "name": "Ask: claiming another team in the body (still the key's team, HR key)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('the team field is ignored: not-found for HR', () => pm.response.to.have.status(404));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"question\": \"What is the engineering on-call rotation?\",\n  \"team\": \"engineering\"\n}"
+        },
+        "url": { "raw": "{{baseUrl}}/ask", "host": ["{{baseUrl}}"], "path": ["ask"] }
+      }
+    },
+    {
+      "name": "Ask: empty question (400)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 400', () => pm.response.to.have.status(400));",
+              "pm.test('error shape', () => {",
+              "  const body = pm.response.json();",
+              "  pm.expect(body.success).to.eql(false);",
+              "  pm.expect(body.error).to.be.a('string');",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"question\": \"\"\n}" },
+        "url": { "raw": "{{baseUrl}}/ask", "host": ["{{baseUrl}}"], "path": ["ask"] }
+      }
+    },
+    {
+      "name": "Ask: missing API key (401)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 401', () => pm.response.to.have.status(401));",
+              "pm.test('error body', () => {",
+              "  pm.expect(pm.response.json()).to.eql({ success: false, error: 'Invalid or missing API key' });",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": { "type": "noauth" },
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"question\": \"What is the employee leave policy?\"\n}" },
+        "url": { "raw": "{{baseUrl}}/ask", "host": ["{{baseUrl}}"], "path": ["ask"] }
+      }
+    }
+  ]
+}

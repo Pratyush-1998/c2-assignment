@@ -1,0 +1,234 @@
+# Secure Knowledge Assistant: the whole application with ONE command:
+#
+#     docker compose up --build
+#
+# Then open http://localhost:5173 (frontend) and http://localhost:4000/api/health (backend).
+# The FIRST start downloads the two Ollama models (about 2.3 GB) and loads the sample documents
+# automatically; the question-answering endpoint works once the "ollama-pull" and "ingest" services
+# have finished. See "Run it with Docker" in README.md.
+#
+# Settings: every ${NAME:-default} below can be changed with an optional file named ".env" next to this
+# file (copy .env.example). Without it the DEMO values are used, which is fine for your own machine only.
+# For anything else set APP_ENV=production: the backend then refuses to start with demo keys.
+#
+# SECURITY NOTES
+#   - No secret is built into an image. Keys are passed to the containers when they start.
+#   - ChromaDB and Ollama have NO login. They live on the private "data" network and publish NO port to
+#     the host, so only the backend (and the one-time jobs) can reach them. Team filtering is done by
+#     the backend: anyone who could reach ChromaDB directly could read every document.
+#   - The published ports are bound to 127.0.0.1 (this machine only). Put a reverse proxy with HTTPS in
+#     front of them before exposing the app to a network.
+
+name: secure-knowledge-assistant
+
+# ---- Shared pieces (YAML anchors) --------------------------------------------------------------
+
+x-logging: &logging
+  logging:
+    driver: json-file
+    options:
+      max-size: "10m" # container logs (including the audit log) rotate instead of filling the disk
+      max-file: "3"
+
+# For our own Node/nginx containers: no extra privileges, no Linux capabilities (they need none).
+x-hardening: &hardening
+  <<: *logging
+  security_opt:
+    - no-new-privileges:true
+  cap_drop:
+    - ALL
+
+x-backend-build: &backend-build
+  context: ./backend
+  dockerfile: Dockerfile
+
+# Settings shared by everything that runs the backend code (API, ingest job, MCP server).
+# Docker's "localhost" is the container itself, so the other services are reached by service name.
+x-backend-env: &backend-env
+  NODE_ENV: ${APP_ENV:-development}
+  PORT: "4000"
+  CORS_ORIGIN: ${CORS_ORIGIN:-http://localhost:5173}
+  CHROMA_URL: http://chromadb:8000
+  CHROMA_COLLECTION: ${CHROMA_COLLECTION:-knowledge_chunks}
+  OLLAMA_BASE_URL: http://ollama:11434
+  OLLAMA_MODEL: ${OLLAMA_MODEL:-llama3.2}
+  OLLAMA_EMBED_MODEL: ${OLLAMA_EMBED_MODEL:-nomic-embed-text}
+  ASK_RATE_LIMIT_PER_MINUTE: ${ASK_RATE_LIMIT_PER_MINUTE:-10}
+  AUTH_FAILURE_LIMIT: ${AUTH_FAILURE_LIMIT:-20}
+  # DEMO keys (the same ones as backend/.env.example). Set real ones in .env and APP_ENV=production.
+  API_KEY_HR: ${API_KEY_HR:-demo-hr-key-7f3a9c1e2b4d}
+  API_KEY_FINANCE: ${API_KEY_FINANCE:-demo-finance-key-5d8e0a6c9b31}
+  API_KEY_ENGINEERING: ${API_KEY_ENGINEERING:-demo-engineering-key-2c4f7b8a1e90}
+
+services:
+  # ---- 1. React frontend (nginx serves the built files) ----
+  frontend:
+    <<: *hardening
+    build:
+      context: ./frontend
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-http://localhost:4000} # public address the browser uses
+    image: secure-knowledge-assistant-frontend:local
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${FRONTEND_PORT:-5173}:8080"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - web
+
+  # ---- 2. Node.js backend (REST API) ----
+  backend:
+    <<: *hardening
+    build: *backend-build
+    image: secure-knowledge-assistant-backend:local
+    init: true
+    restart: unless-stopped
+    environment: *backend-env
+    ports:
+      - "127.0.0.1:${BACKEND_PORT:-4000}:4000"
+    healthcheck:
+      # The slim Node image has no curl or wget, so Node itself makes the request.
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:4000/api/health').then((r) => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    # The backend only starts after the two services it needs are healthy.
+    depends_on:
+      chromadb:
+        condition: service_healthy
+      ollama:
+        condition: service_healthy
+    networks:
+      - web
+      - data
+
+  # ---- 3. ChromaDB (vector database) ----
+  chromadb:
+    <<: *logging
+    security_opt:
+      - no-new-privileges:true
+    image: chromadb/chroma:1.5.9
+    restart: unless-stopped
+    volumes:
+      - chroma-data:/data # persistent: documents survive "docker compose down"
+    healthcheck:
+      # The image has bash but no curl: open a TCP connection and ask the heartbeat endpoint.
+      test:
+        - CMD
+        - /bin/bash
+        - -c
+        - "exec 3<>/dev/tcp/127.0.0.1/8000 && printf 'GET /api/v2/heartbeat HTTP/1.0\\r\\n\\r\\n' >&3 && grep -q '200 OK' <&3"
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 10s
+    networks:
+      - data
+
+  # ---- 4. Ollama (local language model + embeddings) ----
+  ollama:
+    <<: *logging # (no cap_drop here: the official Ollama image runs as root and manages its own files)
+    image: ollama/ollama:0.40.19
+    restart: unless-stopped
+    volumes:
+      - ollama-data:/root/.ollama # persistent: downloaded models survive "docker compose down"
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 10s
+      retries: 12
+      start_period: 10s
+    # NVIDIA GPU (optional, needs the NVIDIA Container Toolkit): uncomment to make answers much faster.
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: all
+    #           capabilities: [gpu]
+    networks:
+      - data
+
+  # ---- One-time job: download the two Ollama models into the ollama-data volume ----
+  # Re-running it is cheap: models that are already present are not downloaded again.
+  ollama-pull:
+    image: ollama/ollama:0.40.19
+    restart: "no"
+    environment:
+      OLLAMA_HOST: http://ollama:11434 # talk to the ollama service, not to a server inside this container
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-llama3.2}
+      OLLAMA_EMBED_MODEL: ${OLLAMA_EMBED_MODEL:-nomic-embed-text}
+    entrypoint: ["/bin/sh", "-c"]
+    command: ['ollama pull "$$OLLAMA_EMBED_MODEL" && ollama pull "$$OLLAMA_MODEL"']
+    depends_on:
+      ollama:
+        condition: service_healthy
+    networks:
+      - data
+
+  # ---- One-time job: load the demo documents (HR, Finance, Engineering, Public) into ChromaDB ----
+  # Safe to run again: documents are replaced, not duplicated.
+  ingest:
+    <<: *hardening
+    build: *backend-build
+    image: secure-knowledge-assistant-backend:local
+    restart: "no"
+    environment: *backend-env
+    command: ["node", "dist/scripts/ingestSamples.js"]
+    depends_on:
+      chromadb:
+        condition: service_healthy
+      ollama-pull: # the embedding model must be downloaded first
+        condition: service_completed_successfully
+    networks:
+      - data
+
+  # ---- 5. MCP server (optional, separately started; see "MCP server in Docker" in README.md) ----
+  # It speaks MCP over stdin/stdout, so it is started by the MCP client on demand, NOT by "up":
+  #     docker compose run --rm -i -T mcp
+  mcp:
+    <<: *hardening
+    profiles: ["mcp"]
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.mcp
+    image: secure-knowledge-assistant-mcp:local
+    init: true
+    restart: "no"
+    stdin_open: true
+    environment:
+      <<: *backend-env
+      MCP_API_KEY: ${MCP_API_KEY:-} # the team key it acts for. Empty = the server refuses to start
+    depends_on:
+      chromadb:
+        condition: service_healthy
+      ollama:
+        condition: service_healthy
+    networks:
+      - data
+
+# Two networks keep the databases away from everything that does not need them:
+#   web  = frontend <-> backend (the part that faces the browser)
+#   data = backend, ChromaDB, Ollama and the one-time jobs (nothing here is published to the host)
+networks:
+  web:
+  data:
+
+# Named volumes: stored by Docker and kept when containers are removed.
+# "docker compose down" keeps them. "docker compose down -v" DELETES them (documents and models).
+volumes:
+  chroma-data:
+  ollama-data:
